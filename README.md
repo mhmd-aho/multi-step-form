@@ -4,8 +4,7 @@ This is a solution to the [Multi-step form challenge on Frontend Mentor](https:/
 
 ## Table of contents
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
+- [The challenge](#the-challenge)
 - [Links](#links)
 - [Built with](#built-with)
 
