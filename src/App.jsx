@@ -25,8 +25,8 @@
     const [plan,setPlan] = useState({type:'Arcade',duration:'Monthly'});
     const[addOns,setAddOns] = useState([]);
     return (
+      <suspense fallback={<Loading />}>  
       <main className="h-screen w-screen flex flex-col sm:flex-row justify-center items-center sm:p-4">
-        <suspense fallback={<Loading />}>  
         <section style={{backgroundImage:`url("${sideBarBg}")`}} className="sm:h-full h-1/3  sm:w-1/4 w-full bg-cover bg-center sm:rounded-2xl flex sm:flex-col flex-row sm:justify-start justify-center items-baseline pt-12 sm:pl-12 gap-6 sm:gap-12" >
           <div className='sm:w-3/4 w-9 flex justify-baseline items-center gap-6 h-9'>
             <div className={`w-9 h-full rounded-full flex justify-center items-center border  font-ubuntu-bold ${currentStep === 1 ?'text-black bg-blue-300 border-blue-300' : 'text-white bg-transparent border-white'} `} >
@@ -70,8 +70,8 @@
         {currentStep === 3 && <StepThree setCurrentStep={setCurrentStep} duration={plan.duration} setAddOns={setAddOns} />}
         {currentStep === 4 && <StepFour plan={plan} addOns={addOns} setCurrentStep={setCurrentStep}/>}
         {currentStep === 5 && <Greeting />}
-        </suspense>
       </main>
+      </suspense>
     )
   }
 
